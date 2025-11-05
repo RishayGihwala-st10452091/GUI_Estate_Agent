@@ -1,0 +1,11 @@
+Estate Agent Report
+*****************************************
+ESTATE AGENT SALES REPORT
+===================================
+Agent Name: ronnie
+Location: Cape Town
+Property Price: R150000
+Commission (%): 10%
+Commission Earned: R15000.00
+===================================
+*****************************************
